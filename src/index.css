@@ -2,22 +2,23 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
   html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
   }
-
-  body {
-    @apply bg-primary text-neutral-100 font-sans antialiased;
-  }
-
-  ::selection {
-    @apply bg-accent/30 text-white;
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
 
-@layer utilities {
-  .text-gradient {
-    @apply bg-gradient-to-r from-white to-neutral-400 bg-clip-text text-transparent;
-  }
+:focus-visible {
+  outline: 2px solid #f5b544;
+  outline-offset: 2px;
 }
