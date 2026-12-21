@@ -247,9 +247,9 @@ export const t = {
     heroCtaProjects: 'Ver meus projetos',
     heroCtaContact: 'Falar comigo',
     openTo: 'Aceito projetos remotos',
-    aiTitle: 'O que eu faço com IA',
+    aiTitle: 'Estudando IA',
     aiText:
-      'Comecei a mexer com IA por curiosidade e fui ficando. Hoje estudo RAG e agentes, quase tudo rodando com modelo local no meu notebook, com Ollama. São projetos de estudo, não vou fingir que é produção. Mas é assim que eu aprendo: construindo, quebrando e arrumando.',
+      'Estudo IA pra me manter atualizado e melhorar como desenvolvedor. Na prática, isso é RAG e agentes rodando local no meu notebook, com Ollama.',
     aiCards: [
       { title: 'RAG nos meus documentos', text: 'Busca por significado no Postgres com pgvector, respondendo só com o que tá no documento.' },
       { title: 'Agentes com revisão', text: 'Um agente escreve, outro revisa. Se não aprovar, volta. Com limite pra não ficar em loop.' },
@@ -289,9 +289,9 @@ export const t = {
     heroCtaProjects: 'See my projects',
     heroCtaContact: 'Talk to me',
     openTo: 'Open to remote projects',
-    aiTitle: 'What I do with AI',
+    aiTitle: 'Studying AI',
     aiText:
-      "I started playing with AI out of curiosity and stayed. Today I study RAG and agents, mostly running local models on my notebook with Ollama. These are study projects, I won't pretend they're production systems. But that's how I learn: building, breaking and fixing.",
+      'I study AI to keep up with where development is going and to get better at my work. In practice, that means RAG and agents running locally on my notebook with Ollama.',
     aiCards: [
       { title: 'RAG over my documents', text: 'Search by meaning in Postgres with pgvector, answering only with what is in the document.' },
       { title: 'Agents with review', text: 'One agent writes, another reviews. If it does not approve, it goes back. With a limit so it does not loop.' },
